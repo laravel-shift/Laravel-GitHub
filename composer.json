@@ -1,7 +1,20 @@
 {
     "name": "graham-campbell/github",
     "description": "GitHub Is A GitHub Bridge For Laravel",
-    "keywords": ["laravel", "framework", "github", "php-github-api", "PHP GitHub API", "github bridge", "bridge", "GitHub", "Laravel GitHub", "Laravel-GitHub", "Graham Campbell", "GrahamCampbell"],
+    "keywords": [
+        "laravel",
+        "framework",
+        "github",
+        "php-github-api",
+        "PHP GitHub API",
+        "github bridge",
+        "bridge",
+        "GitHub",
+        "Laravel GitHub",
+        "Laravel-GitHub",
+        "Graham Campbell",
+        "GrahamCampbell"
+    ],
     "license": "MIT",
     "authors": [
         {
@@ -11,19 +24,19 @@
         }
     ],
     "require": {
-        "php":  "^7.4.15 || ^8.0.2",
+        "php": "^7.4.15 || ^8.0.2",
         "graham-campbell/bounded-cache": "^1.2 || ^2.2",
         "graham-campbell/manager": "^5.1",
         "guzzlehttp/guzzle": "^7.8.1",
         "guzzlehttp/psr7": "^2.6.2",
-        "illuminate/contracts": "^8.75 || ^9.0 || ^10.0 || ^11.0",
-        "illuminate/support": "^8.75 || ^9.0 || ^10.0 || ^11.0",
-        "knplabs/github-api": "3.14.*",
+        "illuminate/contracts": "^8.75 || ^9.0 || ^10.0 || ^11.0 || ^12.0",
+        "illuminate/support": "^8.75 || ^9.0 || ^10.0 || ^11.0 || ^12.0",
+        "knplabs/github-api": "3.14.* || ^3.16",
         "lcobucci/jwt": "^4.3 || ^5.2",
         "symfony/cache": "^5.4 || ^6.0 || ^7.0"
     },
     "require-dev": {
-        "graham-campbell/analyzer": "^4.1",
+        "graham-campbell/analyzer": "^4.1 || ^5.0",
         "graham-campbell/testbench": "^6.1",
         "mockery/mockery": "^1.6.6",
         "phpunit/phpunit": "^9.6.17 || ^10.5.13"
