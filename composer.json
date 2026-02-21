@@ -1,7 +1,20 @@
 {
     "name": "graham-campbell/github",
     "description": "GitHub Is A GitHub Bridge For Laravel",
-    "keywords": ["laravel", "framework", "github", "php-github-api", "PHP GitHub API", "github bridge", "bridge", "GitHub", "Laravel GitHub", "Laravel-GitHub", "Graham Campbell", "GrahamCampbell"],
+    "keywords": [
+        "laravel",
+        "framework",
+        "github",
+        "php-github-api",
+        "PHP GitHub API",
+        "github bridge",
+        "bridge",
+        "GitHub",
+        "Laravel GitHub",
+        "Laravel-GitHub",
+        "Graham Campbell",
+        "GrahamCampbell"
+    ],
     "license": "MIT",
     "authors": [
         {
@@ -16,8 +29,8 @@
         "graham-campbell/manager": "^5.2",
         "guzzlehttp/guzzle": "^7.9.2",
         "guzzlehttp/psr7": "^2.7.0",
-        "illuminate/contracts": "^10.44 || ^11.0 || ^12.0",
-        "illuminate/support": "^10.44 || ^11.0 || ^12.0",
+        "illuminate/contracts": "^10.44 || ^11.0 || ^12.0 || ^13.0",
+        "illuminate/support": "^10.44 || ^11.0 || ^12.0 || ^13.0",
         "knplabs/github-api": "3.16.*",
         "lcobucci/jwt": "^5.2",
         "symfony/cache": "^6.2 || ^7.0"
